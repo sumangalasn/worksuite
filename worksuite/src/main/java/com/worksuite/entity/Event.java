@@ -1,0 +1,2 @@
+package com.worksuite.entity; import jakarta.persistence.*; import java.time.LocalDateTime;
+@Entity public class Event { @Id @GeneratedValue private Long id; private String title; private LocalDateTime startAt; public Long getId(){return id;} public void setId(Long id){this.id=id;} public String getTitle(){return title;} public void setTitle(String t){this.title=t;} public LocalDateTime getStartAt(){return startAt;} public void setStartAt(LocalDateTime s){this.startAt=s;} }

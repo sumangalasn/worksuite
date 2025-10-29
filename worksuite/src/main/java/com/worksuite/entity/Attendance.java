@@ -1,0 +1,2 @@
+package com.worksuite.entity; import jakarta.persistence.*; import java.time.LocalDate;
+@Entity public class Attendance { @Id @GeneratedValue private Long id; private LocalDate date; @ManyToOne private Employee employee; public Long getId(){return id;} public void setId(Long id){this.id=id;} public LocalDate getDate(){return date;} public void setDate(LocalDate d){this.date=d;} public Employee getEmployee(){return employee;} public void setEmployee(Employee e){this.employee=e;} }

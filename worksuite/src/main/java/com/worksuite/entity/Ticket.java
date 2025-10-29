@@ -1,0 +1,2 @@
+package com.worksuite.entity; import jakarta.persistence.*;
+@Entity public class Ticket { @Id @GeneratedValue private Long id; private String subject; private String status; @ManyToOne private Client client; public Long getId(){return id;} public void setId(Long id){this.id=id;} public String getSubject(){return subject;} public void setSubject(String s){this.subject=s;} public String getStatus(){return status;} public void setStatus(String s){this.status=s;} public Client getClient(){return client;} public void setClient(Client c){this.client=c;} }

@@ -1,0 +1,2 @@
+package com.worksuite.entity; import jakarta.persistence.*; import java.math.BigDecimal;
+@Entity public class Expense { @Id @GeneratedValue private Long id; private BigDecimal amount; private String description; public Long getId(){return id;} public void setId(Long id){this.id=id;} public BigDecimal getAmount(){return amount;} public void setAmount(BigDecimal a){this.amount=a;} public String getDescription(){return description;} public void setDescription(String d){this.description=d;} }
