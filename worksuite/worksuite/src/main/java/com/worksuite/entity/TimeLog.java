@@ -1,0 +1,2 @@
+package com.worksuite.entity; import jakarta.persistence.*; import java.time.Duration;
+@Entity public class TimeLog { @Id @GeneratedValue private Long id; private Duration duration; @ManyToOne private Employee employee; public Long getId(){return id;} public void setId(Long id){this.id=id;} public Duration getDuration(){return duration;} public void setDuration(Duration d){this.duration=d;} public Employee getEmployee(){return employee;} public void setEmployee(Employee e){this.employee=e;} }
